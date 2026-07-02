@@ -1,8 +1,3 @@
-'''
-Name: Charmaine Chee Hing Yi 
-Student ID: 33520399
-Question: A1Q2
-'''
 import sys
 
 
@@ -210,6 +205,6 @@ if __name__ == "__main__":
         if pos1 not in distance_wrt_pat or distance < distance_wrt_pat[pos1]:
             distance_wrt_pat[pos1] = distance
 
-    with open ("output_a1q2.txt", "w") as out_file: 
+    with open ("output.txt", "w") as out_file: 
         for pos in sorted(distance_wrt_pat.keys()):
             out_file.write(f"{pos} {distance_wrt_pat[pos]}\n")
